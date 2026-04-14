@@ -1,0 +1,129 @@
+*{
+    margin: 0px;
+    padding: 0px;
+}
+/* main{
+    background-image: url("https://static.vecteezy.com/system/resources/previews/001/879/980/non_2x/playful-tic-tac-toe-free-vector.jpg");
+    background-size:cover;
+    background-repeat: no-repeat;
+    background-position: center;
+
+} */
+body
+{
+    background-color: none;
+    color: rgb(230, 220, 220);
+    text-align: center;
+    background-image: url("https://static.vecteezy.com/system/resources/previews/001/879/980/non_2x/playful-tic-tac-toe-free-vector.jpg");
+    background-size:cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    font-size: 50px;
+
+}
+.game{
+    height: 60vh;
+    width:60vh;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 1.5vmin;
+    border: none;
+    border-radius: 1vmin;
+    color: brown;
+}
+.container{
+    height: 70vmin;
+     display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 1.5vmin;
+
+}
+
+.box{
+    height: 18vmin;
+    width: 18vmin;
+    border: none;
+    border-radius: 0.5rem;
+    color: rgb(32, 24, 24);
+    font-size: 8vmin;
+    background-color: rgba(237, 241, 215, 0.54);
+}
+.box:hover{
+    background-color: rgb(205, 164, 115);
+}
+#reset-btn{
+    border: 1rem;
+    color: white;
+    background-color: black;
+    padding: 1rem;
+    font-size: 1.25rem;
+    border: none;
+    border-radius: 1rem;
+}
+#new-btn{
+    border: 1rem;
+    color: white;
+    background-color: black;
+    padding: 1rem;
+    font-size: 1.25rem;
+    border: none;
+    border-radius: 1rem;
+}
+#msg{
+    color: rgb(236, 220, 220);
+    font:30px;
+    gap:30px;
+}
+.msg-container{
+    height: 20vmin;
+    font-size: 50px;
+    font:30px;
+    gap:20px;
+
+}
+.hide{
+    display: none;
+}
+#logout-btn{
+    color: rgb(20, 18, 18);
+    font-size: 20px;
+    border-radius: 0.2rem;
+    position:relative;
+    left: 500px;
+    width: 72px;
+    height: 27px;
+    border-color: black;
+     background-color:#e4c7c7
+}
+
+/* } color: #070606;
+    font-size: 20px;
+    width:65px;
+    length:50px;
+    border:1rem;
+    border-radius: 0.1rem;
+    align-items: end;
+    position:relative;
+    left: 500px; */
+#signin-btn{
+    position:relative;
+    left:506px;
+    width:69px;
+    height:27px;
+    border-color:rgb(17, 16, 16);
+    border-radius: 0.2rem;
+    opacity: 1;
+    font-size: 20px;
+    color:black;
+     background-color:#e4c7c7;
+}
+#signin-btn:hover {
+    background-color: #8c6868;
+}
+#logout-btn:hover {
+ background-color: #8c6868;
+}
